@@ -1,0 +1,29 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Replit specific
+.replit
+replit.md
+.cache
+.config
+.upm
+.local
+generated-icon.png
+
+# OS
+Thumbs.db
